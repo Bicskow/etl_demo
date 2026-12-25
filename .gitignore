@@ -1,0 +1,28 @@
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Local credentials and environment variables
+.env
+.env.*
+!.env.example
+/.aws/
+
+# Airflow configuration, metadata, logs and generated passwords
+/airflow/airflow.cfg
+/airflow/airflow.db*
+/airflow/logs/
+/airflow/simple_auth_manager_passwords.json.generated
+/airflow/*.pid
+
+# Spark runtime files and downloaded JDBC drivers
+/spark-warehouse/
+/metastore_db/
+/derby.log
+/jars/*.jar
+
+# Original course archive
+/Ex_Files_Data_Engineering_Foundations.zip
